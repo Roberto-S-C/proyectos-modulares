@@ -1,8 +1,8 @@
-<p align="center">
-  <img src="src/assets/images/app-icon.png" alt="Proyectos Modulares CUCEI" width="160">
-</p>
-
 # Proyectos Modulares — aplicación móvil
+
+<p align="center">
+  <img src="src/assets/images/android-icon-logo-foreground.png" alt="Proyectos Modulares CUCEI" width="200">
+</p>
 
 [English](README.md) | Español
 
@@ -29,7 +29,7 @@ La app se comunica con el backend [`proyectos-modulares-api`](https://github.com
 
 ## Arquitectura del sistema
 
-![Arquitectura](documentation/architecture.png)
+![Arquitectura](documentation/architecture.es.png)
 
 La aplicación móvil inicia la sesión de los usuarios con Cognito (y Google), llama a la API en ECS, sube los archivos a S3 con presigned URLs y los descarga mediante CloudFront. Cada parte está documentada en el [README de la API](https://github.com/Roberto-S-C/proyectos-modulares-api/blob/main/README.es.md#1-descripción-general).
 
