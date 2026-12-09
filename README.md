@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="src/assets/images/app-icon.png" alt="Proyectos Modulares CUCEI" width="160">
+</p>
+
 # Proyectos Modulares — mobile app
 
 English | [Español](README.es.md)
@@ -22,6 +26,12 @@ The app talks to the [`proyectos-modulares-api`](https://github.com/Roberto-S-C/
 - React Context for auth state
 - `react-hook-form` for forms and validation
 - `expo-notifications` for push notifications (Expo Push API + Firebase Cloud Messaging)
+
+## System architecture
+
+![Architecture](documentation/architecture.png)
+
+The mobile app signs users in through Cognito (with Google), calls the API on ECS, uploads files to S3 with presigned URLs and downloads them through CloudFront. Each part is documented in the [API README](https://github.com/Roberto-S-C/proyectos-modulares-api#1-overview).
 
 ---
 
